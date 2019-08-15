@@ -12,7 +12,8 @@ The DriveCleanUp file gets rid of the smallest files on the drive. These small f
 # ImportXXXData
 Imports the specified data from sources to our drive.
 Stock: imports stock history data open/close/high/low from macrotrends.com, saved in separate files
-*DER: debt/equity ratio from macrotrends, saved in 1 file, divided in quarters*
-*PER: PE ratio from macrotrends, saved in 1 file, divided in quarters*
-EPS: earnings per share from macrotrends, saved in 1 file, divided in quarters
-Dividend?: amount of dividend a company has paid each quarter, saved?
+* DER: debt/equity ratio from macrotrends, saved in 1 file, divided in quarters
+* PER: PE ratio from macrotrends, saved in 1 file, divided in quarters
+* EPS: earnings per share from macrotrends, saved in 1 file, divided in quarters
+* Dividend?: amount of dividend a company has paid each quarter, saved?
+* 
