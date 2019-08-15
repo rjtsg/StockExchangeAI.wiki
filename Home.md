@@ -9,8 +9,10 @@ Some known errors of this are excel not closing properly and corrupted files on 
 # DriveCleanUp (old)
 The DriveCleanUp file gets rid of the smallest files on the drive. These small files exist, because older quarterly reports on the SEC site do not have an uploaded excel file. The excel files created and uploaded on to the drive are thus empty and of no value.
 
-# ImportStockData
-Imports all stock data of the dates available, open/close/high/low, and saves it to a .xlsx file on the drive for each company in the CIK list.
-
-# ImportEPSData
-Loads all the available earnings-per-share data from the site in to a .xlsx file and uploads it to the drive. It contains all the data available in the tickers.xlsx
+# ImportXXXData
+Imports the specified data from sources to our drive.
+Stock: imports stock history data open/close/high/low from macrotrends.com, saved in separate files
+DER: debt/equity ratio from macrotrends, saved in 1 file, divided in quarters
+PER: PE ratio from macrotrends, saved in 1 file, divided in quarters
+EPS: earnings per share from macrotrends, saved in 1 file, divided in quarters
+Dividend?: amount of dividend a company has paid each quarter, saved?
