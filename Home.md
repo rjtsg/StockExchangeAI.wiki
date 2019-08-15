@@ -7,12 +7,12 @@ CheckAndUploadDJ.py has as input the CIK dictionary of the companies that want t
 Some known errors of this are excel not closing properly and corrupted files on the SEC site. The first problem can be dealt with by restarting the program and making sure that all other programs are closed. The second one is not solved yet, but could be bypassed to skipping the company in the research (which is not ideal) and hoping that it is some of the last files it needed to upload.
 
 # DriveCleanUp (old)
-The DriveCleanUp file gets rid of the smallest files on the drive. These small files exist, because older quarterly reports on the SEC site do not have an uploaded excel file. The excel files created and uploaded on to the drive are thus empty and of no value.
+The DriveCleanUp file gets rid of the smallest files on the drive. These small files exist, because older quarterly  reports on the SEC site do not have an uploaded excel file. The excel files created and uploaded on to the drive are thus empty and of no value.
 
 # ImportXXXData
 Imports the specified data from sources to our drive.
 Stock: imports stock history data open/close/high/low from macrotrends.com, saved in separate files
-DER: debt/equity ratio from macrotrends, saved in 1 file, divided in quarters
-PER: PE ratio from macrotrends, saved in 1 file, divided in quarters
+*DER: debt/equity ratio from macrotrends, saved in 1 file, divided in quarters*
+*PER: PE ratio from macrotrends, saved in 1 file, divided in quarters*
 EPS: earnings per share from macrotrends, saved in 1 file, divided in quarters
 Dividend?: amount of dividend a company has paid each quarter, saved?
