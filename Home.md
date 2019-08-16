@@ -16,4 +16,7 @@ Stock: imports stock history data open/close/high/low from macrotrends.com, save
 * PER: PE ratio from macrotrends, saved in 1 file, divided in quarters
 * EPS: earnings per share from macrotrends, saved in 1 file, divided in quarters
 * Dividend?: amount of dividend a company has paid each quarter, saved?
-* 
+* Revenue: from macrotrends in millions
+
+# Runnit
+This runs all the Import files and stores the data on the drive
