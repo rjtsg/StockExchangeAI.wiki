@@ -20,3 +20,6 @@ Stock: imports stock history data open/close/high/low from macrotrends.com, save
 
 # Runnit
 This runs all the Import files and stores the data on the drive
+
+# Local branches
+To get old deleted branches out of the listing shown by: git branch -a use: git remote prune origin
