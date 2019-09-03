@@ -1,0 +1,1 @@
+This page informs you how the data is mined.
